@@ -1,0 +1,7 @@
+Sample threat report text for IOC extraction demo.
+
+Observed C2: 185.220.101.45
+Domain: evil-example.com
+SHA256: a1b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef123456
+MD5: d41d8cd98f00b204e9800998ecf8427e
+Additional IP: 192.0.2.1

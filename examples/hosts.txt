@@ -1,0 +1,4 @@
+# Example hosts for SSH banner check
+github.com
+google.com
+cloudflare.com
